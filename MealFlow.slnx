@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MealFlow.Core/MealFlow.Core.csproj" />
+  <Project Path="MealFlow.Infrastructure/MealFlow.Infrastructure.csproj" />
+  <Project Path="MealFlow.Web/MealFlow.Web.csproj" />
+</Solution>
